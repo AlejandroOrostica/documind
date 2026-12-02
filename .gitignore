@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets: never commit. Use .env.example as the template.
+.env
+.env.*
+!.env.example
+
+# Source documents and local caches (can be large; re-downloadable)
+data/*
+!data/.gitkeep
+.cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Personal mentoring instructions (kept local)
+CLAUDE.md
